@@ -1,0 +1,14 @@
+﻿@model Personel
+
+<form asp-controller="Personel" asp-action="UpdatePersonel" method="post">
+<input type="hidden" asp-for="PersonelId" />
+<div class="mb-3">
+    <label asp-for="Name"></label>
+    <input asp-for="Name" class="form-control" />
+</div>
+<div class="mb-3">
+    <label asp-for="Surname"></label>
+    <input asp-for="Surname" class="form-control" />
+</div>
+<button class="btn btn-primary" type="submit">Güncelle</button>
+</form>
